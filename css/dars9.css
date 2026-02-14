@@ -1,0 +1,25 @@
+.body {
+    background-color: #3a6e7e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    width: 40%;
+    border-radius: 10px;
+    padding: 50px;
+    background-color: white;
+}
+
+.bg-icon {
+    color: deepskyblue;
+    align-items: center;
+    justify-content: center;
+    display: grid;
+    width: 50px;
+}
+
+
+

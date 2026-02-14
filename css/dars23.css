@@ -1,0 +1,66 @@
+.wh1 {
+  width: 70px;
+  height: 50px;
+}
+.wh2 {
+  width: 200px;
+  height: 50px;
+}
+.wh3 {
+  width: 50px;
+  height: 100px;
+}
+.wh4 {
+  width: 50px;
+  height: 50px;
+}
+.wh5 {
+  width: 490px;
+  height: 50px;
+}
+.square {
+  border-radius: 10px;
+  margin: 5px;
+  font-weight: bold;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+.delete {
+  text-align: center;
+  width: 100px;
+  height: 50px;
+}
+
+.bg1 {
+  background-color: #e2e2e2;
+}
+
+.bg2 {
+  background-color: #e0e0ff;
+}
+
+.bg3 {
+  background-color: #ccf19a;
+}
+
+.bg4 {
+  background-color: #f5d786;
+}
+
+.bg5 {
+  background-color: #c1f2f2;
+}
+
+.bg6 {
+  background-color: #ddb8ef;
+}
+
+.bg7 {
+  background-color: #9adaef;
+}
+
+.bg8 {
+  background-color: #f6e9ae;
+}

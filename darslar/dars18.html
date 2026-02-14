@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Natijani toping</h1>
+<h1 id="matn"> ? + ? = 20</h1>
+<button onclick="natija(15, 3)"> 15, 3</button>
+<button onclick="natija(13, 6)"> 13, 6</button>
+<button onclick="natija(11, 9)"> 11, 9</button>
+<script>
+    function natija(son1, son2){
+        document.getElementById('matn').innerText = hisobla(son1, son2)
+    }
+    function hisobla(son1, son2){
+return son1 + " + " + son2 + " = 20"
+
+    }
+
+
+</script>
+
+</body>
+</html>

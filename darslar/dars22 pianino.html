@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href=" ../bootstrap-5.3.2-dist/bootstrap-5.3.2-dist/css/bootstrap.min.css">
+    <style>
+        .keyboard {
+            width: 50px;
+            height: 300px;
+        }
+    </style>
+</head>
+<body class="d-gri vh-10">
+
+<div class="card bg-dark m-auto border-0 rounded-4 p-3 w-75 ">
+    <div class="row text-white-50">
+        <div class="col-3 fs-1 fw-bold">
+            PIANO
+        </div>
+        <div class="col-3 text-end fs-3 pt-2">
+            Volume
+            <input type="range" max="1" min="0" step="0.1" oninput="changeVal(thisd.value)">
+        </div>
+        <div class="col-5 fs-3 pt-2">
+            <div class="row">
+                <div class="col text-end">Shov keys</div>
+                <div class="col">
+                    <div class="form-check form-switch">
+                        <input onchange="showKey()" id="keyShow" class="form-check-input" type="checkbox"
+                               role="switch">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-5 fs-1 fw-bold">
+        <div class="col">
+            <div id="q" onclick="playSound('q')" class="card keyboard d-grid">
+                <span id="keyQ" class="mx-auto mt-auto">Q</span>
+            </div>
+        </div>
+        <div class="col">
+            <div id="w" onclick="playSound('w')" class="card keyboard d-grid ">
+                <span id="keyW" class="mx-auto mt-auto">W</span>
+            </div>
+        </div>
+        <div class="col">
+            <div id="e" onclick="playSound('e')" class="card keyboard d-grid ">
+                <span id="keyE" class="mx-auto mt-auto">E</span>
+            </div>
+        </div>
+        <div class="col">
+            <div id="r" onclick="playSound('r')" class="card keyboard d-grid ">
+                <span id="keyR" class="mx-auto mt-auto">R</span>
+            </div>
+        </div>
+
+        <div class="col">
+            <div id="t" onclick="playSound('t')" class="card keyboard d-grid ">
+                <span id="keyT" class="mx-auto mt-auto">T</span>
+            </div>
+        </div>
+
+        <div class="col">
+            <div id="y" onclick="playSound('y')" class="card keyboard d-grid ">
+                <span id="keyY" class="mx-auto mt-auto">Y</span>
+            </div>
+        </div>
+
+        <div class="col">
+            <div id="u" onclick="playSound('u')" class="card keyboard d-grid ">
+                <span id="keyU" class="mx-auto mt-auto">U</span>
+            </div>
+        </div>
+
+        <div class="col">
+            <div id="i" onclick="playSound('i')" class="card keyboard d-grid ">
+                <span id="keyI" class="mx-auto mt-auto">I</span>
+            </div>
+        </div>
+
+        <div class="col">
+            <div id="o" onclick="playSound('o')" class="card keyboard d-grid ">
+                <span id="keyO" class="mx-auto mt-auto">O</span>
+            </div>
+        </div>
+        
+        <div class="col">
+            <div id="p" onclick="playSound('p')" class="card keyboard d-grid ">
+                <span id="keyP" class="mx-auto mt-auto">P</span>
+            </div>
+        </div>
+
+        <div class="col">
+            <div id="[" onclick="playSound('[')" class="card keyboard d-grid ">
+                <span id="key[" class="mx-auto mt-auto">[</span>
+            </div>
+        </div>
+
+        <div class="col">
+            <div id="]" onclick="playSound(']')" class="card keyboard d-grid ">
+                <span id="key]" class="mx-auto mt-auto">]
+                </span>
+            </div>
+        </div>
+    </div>
+    <audio id="music"></audio>
+    <script src="22.js"></script>
+
+</div>
+</body>
+</html>
